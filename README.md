@@ -61,7 +61,6 @@ cd $env:USERPROFILE\dotfiles
 | nvim | `%LOCALAPPDATA%\nvim` |
 | vim | `~\_vimrc`, `~\.vimrc` |
 | starship | `~\.config\starship.toml` |
-| claude / codex | `~\.claude\CLAUDE.md`, `~\.codex\AGENTS.md` |
 | zed | `%APPDATA%\Zed\keymap.json` |
 | bash | `~\.bash_custom.sh` (Git Bash 用) |
 

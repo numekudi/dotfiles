@@ -14,7 +14,7 @@ fi
 # Install all dotfiles
 echo "Installing dotfiles..."
 
-packages=("git" "zsh" "nvim" "vim" "bash" "tmux" "copilot" "gemini" "starship" "zed" "claude" "codex" "pi" "wezterm")
+packages=("git" "zsh" "nvim" "vim" "bash" "tmux" "starship" "zed" "wezterm")
 
 for package in "${packages[@]}"; do
     echo "Installing $package"
@@ -24,15 +24,6 @@ done
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-# Create skills symlinks
-echo "Creating skills symlinks..."
-for tool in claude copilot gemini; do
-    hidden_dir="$DOTFILES_DIR/$tool/.$tool"
-    if [ -d "$hidden_dir" ]; then
-        ln -sfn "../../agents/.agents/skills" "$hidden_dir/skills"
-        echo "  $tool/.${tool}/skills -> agents/.agents/skills"
-    fi
-done
 
 # Sync Zed config to Windows (WSL only)
 # On WSL, Zed runs as a native Windows app and reads its config from the Windows
