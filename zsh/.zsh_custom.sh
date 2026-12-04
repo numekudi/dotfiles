@@ -13,6 +13,6 @@ fi
 
 
 # .zshrc
-# if [ -f ~/.zsh_custom ]; then
+# if [ -f ~/.zsh_custom.sh ]; then
 #    source ~/.zsh_custom.sh
 # fi

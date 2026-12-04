@@ -7,6 +7,6 @@ export EDITOR=nvim
 
 
 # .bashrc
-# if [ -f ~/.bash_custom ]; then
+# if [ -f ~/.bash_custom.sh ]; then
 #    source ~/.bash_custom.sh
 # fi
