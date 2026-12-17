@@ -26,7 +26,7 @@ vim.opt.updatetime = 250
 vim.opt.splitright = true
 vim.opt.splitbelow = true
 vim.opt.clipboard = "unnamedplus"
-
+vim.opt.completeopt = { "menu", "menuone", "noselect", "noinsert" }
 -- 検索: 既定では大文字小文字を無視し、検索語に大文字が含まれる場合のみ区別する
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
