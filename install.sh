@@ -24,6 +24,11 @@ done
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
+echo "Linking agent instructions..."
+agents_src="$DOTFILES_DIR/agents/AGENTS_MD_TEMPLATE.md"
+mkdir -p "$HOME/.claude" "$HOME/.codex"
+ln -sfn "$agents_src" "$HOME/.claude/CLAUDE.md"
+ln -sfn "$agents_src" "$HOME/.codex/AGENTS.md"
 
 # Sync Zed config to Windows (WSL only)
 # On WSL, Zed runs as a native Windows app and reads its config from the Windows
